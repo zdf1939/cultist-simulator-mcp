@@ -1,0 +1,6 @@
+{
+  "name": "CultistMCP",
+  "version": "0.4.6",
+  "author": "Cultist Simulator MCP contributors",
+  "description": "Local MCP bridge for player-visible tabletop actions."
+}
